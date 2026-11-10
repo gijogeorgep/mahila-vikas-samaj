@@ -77,18 +77,35 @@ const OrientationSection = () => {
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         
         {/* Top Header Label */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-green-50 border border-green-200/60 text-green-700 text-xs font-bold rounded-full mb-6 uppercase tracking-wider shadow-sm">
+        {/* Top Section Header */}
+        <div
+          data-aos="fade-up"
+          data-aos-duration="800"
+          className="text-center max-w-3xl mx-auto mb-16"
+        >
+          <span
+            data-aos="fade-down"
+            data-aos-duration="600"
+            className="inline-flex items-center gap-2 px-4 py-1.5 bg-green-50 border border-green-200/60 text-green-700 text-xs font-bold rounded-full mb-6 uppercase tracking-wider shadow-sm"
+          >
             <GraduationCap size={14} className="text-green-600" />
             Field Education Partnership
           </span>
-          <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight leading-[1.15] mb-6">
+          <h2
+            data-aos="fade-up"
+            data-aos-delay="100"
+            className="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight leading-[1.15] mb-6"
+          >
             Building the Next Generation of <br />
             <span className="bg-gradient-to-r from-green-800 via-green-700 to-emerald-600 bg-clip-text text-transparent">
               Community-Centred Social Workers
             </span>
           </h2>
-          <div className="w-20 h-1.5 bg-gradient-to-r from-green-600 to-emerald-400 mx-auto rounded-full" />
+          <div
+            data-aos="zoom-in"
+            data-aos-delay="150"
+            className="w-20 h-1.5 bg-gradient-to-r from-green-600 to-emerald-400 mx-auto rounded-full"
+          />
         </div>
 
         {/* Content Layout Grid */}
@@ -96,13 +113,22 @@ const OrientationSection = () => {
           
           {/* Left Text / Info Area (7 Columns) */}
           <div className="lg:col-span-7 space-y-6">
-            <p className="text-lg md:text-xl text-gray-800 leading-relaxed font-medium">
+            <p
+              data-aos="fade-up"
+              data-aos-duration="750"
+              className="text-lg md:text-xl text-gray-800 leading-relaxed font-medium"
+            >
               Mahila Vikas Samaj successfully conducted a Concurrent Fieldwork Orientation Programme for the students of Bharata Mata School of Social Work, Thrikkakara, marking the commencement of a collaborative field education initiative under the recently signed Memorandum of Understanding (MoU).
             </p>
 
             <div className="grid sm:grid-cols-2 gap-6 my-8">
               {/* Highlight Card 1 */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100/80 hover:shadow-md transition-shadow">
+              <div
+                data-aos="zoom-in-up"
+                data-aos-delay="100"
+                data-aos-duration="650"
+                className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100/80 hover:shadow-md transition-shadow"
+              >
                 <div className="w-12 h-12 bg-green-50 text-green-700 rounded-xl flex items-center justify-center mb-4">
                   <Compass size={22} />
                 </div>
@@ -113,7 +139,12 @@ const OrientationSection = () => {
               </div>
 
               {/* Highlight Card 2 */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100/80 hover:shadow-md transition-shadow">
+              <div
+                data-aos="zoom-in-up"
+                data-aos-delay="200"
+                data-aos-duration="650"
+                className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100/80 hover:shadow-md transition-shadow"
+              >
                 <div className="w-12 h-12 bg-emerald-50 text-emerald-700 rounded-xl flex items-center justify-center mb-4">
                   <Users size={22} />
                 </div>
@@ -124,7 +155,12 @@ const OrientationSection = () => {
               </div>
 
               {/* Highlight Card 3 */}
-              <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100/80 hover:shadow-md transition-shadow sm:col-span-2">
+              <div
+                data-aos="zoom-in-up"
+                data-aos-delay="300"
+                data-aos-duration="650"
+                className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100/80 hover:shadow-md transition-shadow sm:col-span-2"
+              >
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 shrink-0 bg-teal-50 text-teal-700 rounded-xl flex items-center justify-center">
                     <Sparkles size={22} />
@@ -139,11 +175,19 @@ const OrientationSection = () => {
               </div>
             </div>
 
-            <p className="text-gray-600 leading-relaxed">
+            <p
+              data-aos="fade-up"
+              data-aos-delay="150"
+              className="text-gray-600 leading-relaxed"
+            >
               The interactive orientation included discussions, practical examples, and case-based learning, providing students with valuable insights into grassroots social work practice.
             </p>
 
-            <div className="bg-gray-50/80 border border-gray-100 rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div
+              data-aos="fade-up"
+              data-aos-delay="200"
+              className="bg-gray-50/80 border border-gray-100 rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+            >
               <div>
                 <span className="text-xs uppercase font-bold tracking-wider text-green-700 block mb-1">Session Facilitators</span>
                 <span className="text-gray-800 font-medium text-sm">
@@ -156,7 +200,11 @@ const OrientationSection = () => {
               </div>
             </div>
 
-            <p className="text-gray-600 leading-relaxed">
+            <p
+              data-aos="fade-up"
+              data-aos-delay="250"
+              className="text-gray-600 leading-relaxed"
+            >
               Mahila Vikas Samaj extends its sincere gratitude to the management, faculty, and students of Bharata Mata School of Social Work for their enthusiastic participation and collaboration. We look forward to mentoring the students throughout their concurrent fieldwork journey and working together to strengthen women entrepreneurship, sustainable livelihoods, and community development.
             </p>
           </div>
@@ -167,7 +215,11 @@ const OrientationSection = () => {
             onMouseEnter={() => setIsHovered(true)}
             onMouseLeave={() => setIsHovered(false)}
           >
-            <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl bg-gray-900 border-4 border-white group">
+            <div
+              data-aos="fade-left"
+              data-aos-duration="850"
+              className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl bg-gray-900 border-4 border-white group"
+            >
               
               {/* Slideshow Images */}
               <div className="w-full h-full relative">
@@ -224,7 +276,11 @@ const OrientationSection = () => {
             </div>
 
             {/* Slide Dots / Indicators */}
-            <div className="flex justify-center items-center gap-2.5 py-2">
+            <div
+              data-aos="fade-up"
+              data-aos-delay="200"
+              className="flex justify-center items-center gap-2.5 py-2"
+            >
               {images.map((_, index) => (
                 <button
                   key={index}

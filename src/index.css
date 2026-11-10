@@ -1,8 +1,18 @@
-@import "tailwindcss";
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
 
 @theme {
   --font-montserrat: "Montserrat", sans-serif;
+}
+
+html, body {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Enhanced AOS smooth transitions */
+[data-aos] {
+  pointer-events: auto;
 }
 
 @keyframes slide-down {
@@ -13,4 +23,5 @@
 .animate-slide-down {
   animation: slide-down 0.3s ease-out;
 }
+
 

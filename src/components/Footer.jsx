@@ -3,11 +3,14 @@ import { Link } from "react-router-dom";
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-900 text-gray-300">
+    <footer className="bg-gray-900 text-gray-300 overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 py-16">
         <div className="grid md:grid-cols-4 gap-10">
           {/* About */}
-          <div>
+          <div
+            data-aos="fade-up"
+            data-aos-duration="700"
+          >
             <h3 className="text-xl font-bold text-white mb-4">
               Mahila Vikas Samaj
             </h3>
@@ -15,7 +18,11 @@ const Footer = () => {
               Empowering women through grassroots entrepreneurship, skill
               development and community-driven initiatives across Kerala.
             </p>
-            <div className="flex gap-4">
+            <div
+              data-aos="zoom-in"
+              data-aos-delay="200"
+              className="flex gap-4"
+            >
               <a href="https://www.facebook.com/share/1CqiAa4CY2/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-600 transition-all duration-300 shadow-lg group">
                 <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" className="w-5 h-5 invert group-hover:scale-110 transition-transform" />
               </a>
@@ -32,7 +39,11 @@ const Footer = () => {
           </div>
 
           {/* Quick Links */}
-          <div>
+          <div
+            data-aos="fade-up"
+            data-aos-delay="100"
+            data-aos-duration="700"
+          >
             <h4 className="text-lg font-semibold text-white mb-4">
               Quick Links
             </h4>
@@ -66,7 +77,11 @@ const Footer = () => {
           </div>
 
           {/* Programs */}
-          <div>
+          <div
+            data-aos="fade-up"
+            data-aos-delay="200"
+            data-aos-duration="700"
+          >
             <h4 className="text-lg font-semibold text-white mb-4">Our Work</h4>
             <ul className="space-y-2 text-sm">
               <li className="hover:text-green-400 cursor-pointer transition-colors">Women Entrepreneurship</li>
@@ -78,7 +93,11 @@ const Footer = () => {
           </div>
 
           {/* Contact */}
-          <div>
+          <div
+            data-aos="fade-up"
+            data-aos-delay="300"
+            data-aos-duration="700"
+          >
             <h4 className="text-lg font-semibold text-white mb-4">
               Contact Us
             </h4>
@@ -107,7 +126,11 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-gray-800 mt-12 pt-6 text-sm text-center text-gray-500">
+        <div
+          data-aos="fade-up"
+          data-aos-delay="400"
+          className="border-t border-gray-800 mt-12 pt-6 text-sm text-center text-gray-500"
+        >
           © {new Date().getFullYear()} Mahila Vikas Samaj. All rights reserved.
         </div>
       </div>

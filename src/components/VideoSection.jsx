@@ -33,18 +33,48 @@ const VideoSection = () => {
       <div className="absolute bottom-0 right-0 w-96 h-96 bg-green-50 rounded-full translate-x-1/2 translate-y-1/2 blur-3xl opacity-60"></div>
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className="text-center max-w-3xl mx-auto mb-20">
-          <span className="text-green-600 font-bold tracking-[0.2em] uppercase text-sm mb-4 block">Impact Stories</span>
-          <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6">Our Impact in Motion</h2>
-          <p className="text-gray-600 text-lg leading-relaxed">
+        <div
+          data-aos="fade-up"
+          data-aos-duration="800"
+          className="text-center max-w-3xl mx-auto mb-20"
+        >
+          <span
+            data-aos="fade-down"
+            data-aos-duration="600"
+            className="text-green-600 font-bold tracking-[0.2em] uppercase text-sm mb-4 block"
+          >
+            Impact Stories
+          </span>
+          <h2
+            data-aos="fade-up"
+            data-aos-delay="100"
+            className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6"
+          >
+            Our Impact in Motion
+          </h2>
+          <p
+            data-aos="fade-up"
+            data-aos-delay="200"
+            className="text-gray-600 text-lg leading-relaxed"
+          >
             See firsthand how our programs are making a difference in the lives of women across the region.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
           {videos.map((video, index) => (
-            <div key={index} className="group relative">
-              <div className="relative aspect-video rounded-[2.5rem] overflow-hidden shadow-2xl transition-all duration-700 group-hover:scale-[1.02] bg-gray-900">
+            <div
+              key={index}
+              data-aos="fade-up"
+              data-aos-delay={index * 150}
+              data-aos-duration="800"
+              className="group relative"
+            >
+              <div
+                data-aos="zoom-in"
+                data-aos-delay={index * 150 + 80}
+                className="relative aspect-video rounded-[2.5rem] overflow-hidden shadow-2xl transition-all duration-700 group-hover:scale-[1.02] bg-gray-900"
+              >
                 <video 
                   controls 
                   className="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity"
@@ -66,7 +96,11 @@ const VideoSection = () => {
                 </div>
               </div>
               
-              <div className="mt-8 px-4">
+              <div
+                data-aos="fade-up"
+                data-aos-delay={index * 150 + 150}
+                className="mt-8 px-4"
+              >
                 <h3 className="text-2xl font-bold mb-3 text-gray-900 group-hover:text-green-600 transition-colors">
                   {video.title}
                 </h3>

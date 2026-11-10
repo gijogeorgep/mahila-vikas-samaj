@@ -15,6 +15,8 @@ const GalleryPage = () => {
       <div className="max-w-7xl mx-auto px-6 mb-4">
         <Link
           to="/"
+          data-aos="fade-right"
+          data-aos-duration="600"
           className="inline-flex items-center gap-2 text-green-700 bg-white border border-green-200/80 hover:bg-green-50/80 hover:border-green-300 shadow-sm hover:shadow px-6 py-3 rounded-full text-sm font-extrabold active:scale-95 transition-all"
         >
           <ChevronLeft size={16} className="stroke-[3]" />

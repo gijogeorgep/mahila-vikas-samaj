@@ -40,7 +40,28 @@ import img34 from "../assets/img34.jpeg";
 import img35 from "../assets/img35.jpeg";
 import img36 from "../assets/img36.jpeg";
 import img37 from "../assets/img37.jpeg";
+import img38 from "../assets/img38.jpeg";
+import img39 from "../assets/img39.jpeg";
+
+import ads1 from "../assets/ads_meeting/ads_meeting1.jpeg";
+import ads2 from "../assets/ads_meeting/ads_meeting2.jpeg";
+import ads3 from "../assets/ads_meeting/ads_meeting3.jpeg";
+import ads4 from "../assets/ads_meeting/ads_meeting4.jpeg";
+
+import nirmala1 from "../assets/nirmala/Nirmala1.jpeg";
+import nirmala2 from "../assets/nirmala/Nirmala2.jpeg";
+import nirmala3 from "../assets/nirmala/Nirmala3.jpeg";
+
 const images = [
+  img38,
+  img39,
+  nirmala1,
+  nirmala2,
+  nirmala3,
+  ads1,
+  ads2,
+  ads3,
+  ads4,
   img1,
   img2,
   img3,
@@ -73,7 +94,6 @@ const images = [
   img35,
   img36,
   img37,
-
 ];
 
 const internshipImages = [img29, img30, img31, img33];
@@ -139,39 +159,45 @@ const Gallery = ({ preview = false }) => {
 
       <div className="max-w-7xl mx-auto px-6">
         {/* Heading */}
-        <motion.div
-          initial={{ opacity: 0, y: -20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+        <div
+          data-aos="fade-up"
+          data-aos-duration="800"
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-green-800 to-green-600 bg-clip-text text-transparent">
+          <h2
+            data-aos="fade-up"
+            data-aos-delay="100"
+            className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-green-800 to-green-600 bg-clip-text text-transparent"
+          >
             Our Visual Journey
           </h2>
-          <div className="w-24 h-1.5 bg-gradient-to-r from-green-600 to-green-400 mx-auto rounded-full mb-8" />
-          <p className="text-gray-600 max-w-2xl mx-auto text-lg leading-relaxed">
+          <div
+            data-aos="zoom-in"
+            data-aos-delay="150"
+            className="w-24 h-1.5 bg-gradient-to-r from-green-600 to-green-400 mx-auto rounded-full mb-8"
+          />
+          <p
+            data-aos="fade-up"
+            data-aos-delay="200"
+            className="text-gray-600 max-w-2xl mx-auto text-lg leading-relaxed"
+          >
             Capturing the essence of empowerment and change. A glimpse into the
             lives and initiatives transforming communities across Kerala.
           </p>
-        </motion.div>
+        </div>
 
         {/* Gallery Grid */}
-        <motion.div
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-100px" }}
-          className="columns-1 sm:columns-2 md:columns-3 lg:columns-4 gap-4 space-y-4"
-        >
+        <div className="columns-1 sm:columns-2 md:columns-3 lg:columns-4 gap-4 space-y-4">
           {displayImages.map((img, index) => (
-            <motion.div
+            <div
               key={index}
-              variants={itemVariants}
-              layoutId={`img-${index}`}
+              data-aos="zoom-in"
+              data-aos-delay={(index % 4) * 80}
+              data-aos-duration="650"
               onClick={() => setSelectedIdx(index)}
               className="relative group cursor-pointer break-inside-avoid rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 bg-white"
             >
-              <motion.img
+              <img
                 src={img}
                 alt={`Gallery ${index + 1}`}
                 className="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -180,26 +206,26 @@ const Gallery = ({ preview = false }) => {
 
               {/* Premium Hover Overlay */}
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                <motion.div
-                  initial={{ y: 10, opacity: 0 }}
-                  whileHover={{ y: 0, opacity: 1 }}
-                  className="flex items-center justify-between"
-                >
+                <div className="flex items-center justify-between">
                   <span className="text-white font-medium text-sm">
                     View Moment
                   </span>
                   <div className="bg-white/20 backdrop-blur-md p-2 rounded-full">
                     <Maximize2 size={18} className="text-white" />
                   </div>
-                </motion.div>
+                </div>
               </div>
-            </motion.div>
+            </div>
           ))}
-        </motion.div>
+        </div>
 
         {/* Explore More Button for Homepage Preview */}
         {preview && (
-          <div className="text-center mt-16">
+          <div
+            data-aos="zoom-in"
+            data-aos-delay="200"
+            className="text-center mt-16"
+          >
             <Link
               to="/gallery"
               className="group relative inline-flex items-center gap-3 bg-gradient-to-r from-green-600 to-green-700 text-white px-10 py-4 rounded-full font-bold text-lg shadow-xl shadow-green-950/20 hover:from-green-700 hover:to-green-800 transition-all hover:-translate-y-1 active:scale-95 overflow-hidden"
@@ -221,66 +247,71 @@ const Gallery = ({ preview = false }) => {
       {/* Internship Showcase Section (Only on Full Gallery Page) */}
       {!preview && (
         <div className="max-w-7xl mx-auto px-6 mt-24">
-          <motion.div
-            initial={{ opacity: 0, y: -20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+          <div
+            data-aos="fade-up"
+            data-aos-duration="800"
             className="text-center mb-12"
           >
-            <span className="inline-block text-xs font-semibold tracking-widest uppercase text-green-600 bg-green-50 border border-green-200 px-4 py-1.5 rounded-full mb-4">
+            <span
+              data-aos="fade-down"
+              className="inline-block text-xs font-semibold tracking-widest uppercase text-green-600 bg-green-50 border border-green-200 px-4 py-1.5 rounded-full mb-4"
+            >
               Internship Programme
             </span>
-            <h2 className="text-3xl md:text-4xl font-bold mb-4 bg-gradient-to-r from-green-800 to-green-600 bg-clip-text text-transparent">
+            <h2
+              data-aos="fade-up"
+              data-aos-delay="100"
+              className="text-3xl md:text-4xl font-bold mb-4 bg-gradient-to-r from-green-800 to-green-600 bg-clip-text text-transparent"
+            >
               Learning by Doing
             </h2>
-            <div className="w-16 h-1 bg-gradient-to-r from-green-600 to-green-400 mx-auto rounded-full mb-6" />
-            <p className="text-gray-600 max-w-xl mx-auto text-base leading-relaxed">
+            <div
+              data-aos="zoom-in"
+              data-aos-delay="150"
+              className="w-16 h-1 bg-gradient-to-r from-green-600 to-green-400 mx-auto rounded-full mb-6"
+            />
+            <p
+              data-aos="fade-up"
+              data-aos-delay="200"
+              className="text-gray-600 max-w-xl mx-auto text-base leading-relaxed"
+            >
               A look at our internship initiatives — where young changemakers
               engage directly with communities to turn ideas into real impact.
             </p>
-          </motion.div>
+          </div>
 
-          <motion.div
-            variants={containerVariants}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-80px" }}
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"
-          >
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {internshipImages.map((img, index) => {
               const globalIdx = images.length + index;
               return (
-                <motion.div
+                <div
                   key={globalIdx}
-                  variants={itemVariants}
-                  layoutId={`img-${globalIdx}`}
+                  data-aos="zoom-in"
+                  data-aos-delay={(index % 4) * 100}
+                  data-aos-duration="650"
                   onClick={() => setSelectedIdx(globalIdx)}
                   className="relative group cursor-pointer rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 bg-white aspect-[4/3]"
                 >
-                  <motion.img
+                  <img
                     src={img}
                     alt={`Internship ${index + 1}`}
                     className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
                     loading="lazy"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
-                    <motion.div
-                      initial={{ y: 10, opacity: 0 }}
-                      whileHover={{ y: 0, opacity: 1 }}
-                      className="flex items-center justify-between"
-                    >
+                    <div className="flex items-center justify-between">
                       <span className="text-white font-medium text-sm">
                         View Moment
                       </span>
                       <div className="bg-white/20 backdrop-blur-md p-2 rounded-full">
                         <Maximize2 size={16} className="text-white" />
                       </div>
-                    </motion.div>
+                    </div>
                   </div>
-                </motion.div>
+                </div>
               );
             })}
-          </motion.div>
+          </div>
         </div>
       )}
 

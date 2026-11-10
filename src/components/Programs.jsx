@@ -1,5 +1,4 @@
 import React from "react";
-import { motion } from "framer-motion";
 import {
   Briefcase,
   BookOpen,
@@ -49,67 +48,61 @@ const programs = [
   },
 ];
 
-const containerVariants = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: {
-      staggerChildren: 0.1
-    }
-  }
-};
-
-const itemVariants = {
-  hidden: { opacity: 0, scale: 0.9, y: 20 },
-  visible: {
-    opacity: 1,
-    scale: 1,
-    y: 0,
-    transition: { type: "spring", stiffness: 100, damping: 15 }
-  }
-};
-
 const Programs = () => {
   return (
     <section className="w-full bg-white py-24 overflow-hidden">
       <div className="max-w-7xl mx-auto px-6">
 
         {/* Section Header */}
-        <motion.div
-          initial={{ opacity: 0, y: -20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+        <div
+          data-aos="fade-up"
+          data-aos-duration="800"
           className="text-center max-w-3xl mx-auto mb-20"
         >
-          <span className="inline-block px-4 py-1.5 bg-green-50 text-green-700 text-sm font-bold rounded-full mb-6 uppercase tracking-widest">
+          <span
+            data-aos="fade-down"
+            data-aos-duration="600"
+            className="inline-block px-4 py-1.5 bg-green-50 text-green-700 text-sm font-bold rounded-full mb-6 uppercase tracking-widest"
+          >
             Our Initiatives
           </span>
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 tracking-tight">
+          <h2
+            data-aos="fade-up"
+            data-aos-delay="100"
+            className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 tracking-tight"
+          >
             Empowering Women at the Grassroots
           </h2>
-          <div className="w-20 h-1.5 bg-green-600 mx-auto rounded-full mb-8" />
-          <p className="text-gray-600 text-lg leading-relaxed">
+          <div
+            data-aos="zoom-in"
+            data-aos-delay="150"
+            className="w-20 h-1.5 bg-green-600 mx-auto rounded-full mb-8"
+          />
+          <p
+            data-aos="fade-up"
+            data-aos-delay="200"
+            className="text-gray-600 text-lg leading-relaxed"
+          >
             Our initiatives focus on creating sustainable opportunities for women
             through education, entrepreneurship, and community support.
           </p>
-        </motion.div>
+        </div>
 
         {/* Cards Grid */}
-        <motion.div
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-50px" }}
-          className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8"
-        >
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {programs.map((item, index) => (
-            <motion.div
+            <div
               key={index}
-              variants={itemVariants}
-              whileHover={{ y: -10, transition: { duration: 0.3 } }}
-              className="group bg-white rounded-3xl p-8 shadow-sm hover:shadow-2xl transition-all duration-500 border border-gray-50 relative overflow-hidden"
+              data-aos="fade-up"
+              data-aos-delay={index * 100}
+              data-aos-duration="750"
+              className="group bg-white rounded-3xl p-8 shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 border border-gray-50 relative overflow-hidden"
             >
-              <div className={`w-16 h-16 ${item.color} rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500`}>
+              <div
+                data-aos="zoom-in"
+                data-aos-delay={index * 100 + 100}
+                className={`w-16 h-16 ${item.color} rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500`}
+              >
                 {item.icon}
               </div>
 
@@ -130,9 +123,9 @@ const Programs = () => {
               <span className="absolute -bottom-4 -right-2 text-8xl font-black text-gray-100/50 pointer-events-none group-hover:text-green-500/10 transition-colors">
                 0{index + 1}
               </span>
-            </motion.div>
+            </div>
           ))}
-        </motion.div>
+        </div>
 
       </div>
     </section>
