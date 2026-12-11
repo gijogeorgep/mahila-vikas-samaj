@@ -1,5 +1,6 @@
 import kumblanghiPresidentVideo from "../assets/photos/kumblanghi_panchayath_president.mp4";
 import panchayatPresident1Video from "../assets/photos/pachyath _president_1.mp4";
+import { MaskedReveal, FadeUp, EditorialRule } from "./MotionPrimitives";
 
 const presidentVideos = [
   {
@@ -16,41 +17,44 @@ const PanchayatPresidentsSection = () => {
   return (
     <section
       id="voices-of-panchayat-presidents"
-      className="py-24 bg-gray-50/60 relative overflow-hidden scroll-mt-20"
+      className="py-14 md:py-24 bg-[#f2f1ec] border-t border-[#dedcd3] text-[#1f2421] relative overflow-hidden scroll-mt-20"
     >
       <div className="max-w-7xl mx-auto px-6">
         {/* Heading */}
-        <div
-          data-aos="fade-up"
-          data-aos-duration="800"
-          className="text-center max-w-3xl mx-auto mb-16"
-        >
-          <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6 tracking-tight">
+        <div className="max-w-3xl mb-14">
+          <FadeUp>
+            <span className="text-[11px] uppercase tracking-[0.22em] text-[#2d6a4f] font-medium block mb-4">
+              Local Leadership
+            </span>
+          </FadeUp>
+          <MaskedReveal
+            as="h2"
+            className="font-serif-editorial text-3xl md:text-5xl font-medium text-[#1b4332] tracking-[-0.02em] leading-[1.15]"
+          >
             Voices of Panchayat Presidents
-          </h2>
-          <div className="w-20 h-1.5 bg-green-600 mx-auto rounded-full" />
+          </MaskedReveal>
+          <EditorialRule className="bg-[#dedcd3] mt-8" />
         </div>
 
         {/* 2-Video Grid */}
-        <div className="grid md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-10">
           {presidentVideos.map((video, index) => (
-            <div
-              key={index}
-              data-aos="fade-up"
-              data-aos-delay={index * 150}
-              data-aos-duration="800"
-              className="rounded-[2rem] overflow-hidden shadow-xl bg-gray-900 border border-gray-100 aspect-video"
-            >
-              <video
-                controls
-                preload="metadata"
-                aria-label={video.label}
-                className="w-full h-full object-cover"
-              >
-                <source src={video.src} type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
-            </div>
+            <FadeUp key={index} delay={index * 0.1}>
+              <div className="rounded-sm overflow-hidden bg-[#141a17] border border-[#dedcd3] aspect-video">
+                <video
+                  controls
+                  preload="metadata"
+                  aria-label={video.label}
+                  className="w-full h-full object-cover"
+                >
+                  <source src={video.src} type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+              <p className="mt-3 pt-3 border-t border-[#dedcd3] font-serif-editorial text-base text-[#1f2421]">
+                {video.label}
+              </p>
+            </FadeUp>
           ))}
         </div>
       </div>

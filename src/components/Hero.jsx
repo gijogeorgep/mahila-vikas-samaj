@@ -1,111 +1,123 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import img7 from "../assets/img7.jpeg";
+import { EDITORIAL_EASE } from "./MotionPrimitives";
 
 export const Hero = () => {
   return (
     <section
       id="home"
-      className="relative w-full h-[calc(100svh-88px)] min-h-[520px] bg-cover bg-[position:40%_center] sm:bg-center flex items-center overflow-hidden"
-      style={{
-        backgroundImage: `url(${img7})`,
-      }}
+      className="relative w-full h-[calc(100svh-80px)] min-h-[540px] flex items-end md:items-center overflow-hidden bg-[#141a17]"
     >
-      {/* Brand Green Tint overlay for blending */}
-      <div className="absolute inset-0 bg-green-900/25 mix-blend-multiply"></div>
+      {/* Documentary Background Photo with subtle slow Ken Burns drift */}
+      <motion.img
+        src={img7}
+        alt="Mahila Vikas Samaj grassroots women community"
+        initial={{ scale: 1.07 }}
+        animate={{ scale: 1 }}
+        transition={{ duration: 14, ease: "easeOut" }}
+        className="absolute inset-0 w-full h-full object-cover object-[40%_center] sm:object-center"
+      />
 
-      {/* Dark Overlay with Gradient */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/90 via-black/70 to-black/45 md:bg-gradient-to-r md:from-black/90 md:via-black/55 md:to-transparent"></div>
+      {/* Restrained editorial dark scrim for legible typography */}
+      <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f0c]/95 via-[#0a0f0c]/70 to-[#0a0f0c]/30 md:bg-gradient-to-r md:from-[#0a0f0c]/92 md:via-[#0a0f0c]/68 md:to-[#0a0f0c]/20" />
 
       {/* Content */}
-      <div className="relative max-w-7xl mx-auto px-5 sm:px-6 py-6 md:py-10 grid md:grid-cols-2 gap-8 md:gap-12 items-center w-full">
-
-        {/* Left Content */}
-        <div className="font-montserrat">
-          <p
-            data-aos="fade-down"
-            data-aos-duration="700"
-            className="text-xs sm:text-sm md:text-base uppercase tracking-[0.2em] text-green-400 font-bold mb-3 md:mb-5"
+      <div className="relative max-w-7xl mx-auto px-6 py-12 md:py-16 w-full">
+        <div className="max-w-2xl">
+          {/* Eyebrow */}
+          <motion.p
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.1, ease: EDITORIAL_EASE }}
+            className="text-[11px] sm:text-xs uppercase tracking-[0.22em] text-[#c8d8ce] font-medium mb-5"
           >
             Empowering Women • Transforming Communities
-          </p>
+          </motion.p>
 
-          <h1
-            data-aos="fade-up"
-            data-aos-delay="100"
-            data-aos-duration="800"
-            className="text-4xl sm:text-[2.5rem] md:text-5xl lg:text-6xl font-extrabold text-white leading-[1.1] mb-4 md:mb-6"
-          >
-            Building Stronger <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-200">
-              Women & Communities
+          {/* Masked Minimal Sans Heading */}
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-semibold leading-[1.1] tracking-[-0.025em] mb-6 drop-shadow-[0_2px_14px_rgba(0,0,0,0.5)]">
+            <span className="block overflow-hidden pb-1">
+              <motion.span
+                initial={{ y: "105%", opacity: 0 }}
+                animate={{ y: "0%", opacity: 1 }}
+                transition={{ duration: 0.85, delay: 0.2, ease: EDITORIAL_EASE }}
+                className="block bg-gradient-to-r from-[#ffffff] via-[#e6f9ed] to-[#bbf7d0] bg-clip-text text-transparent"
+              >
+                Building Stronger
+              </motion.span>
+            </span>
+            <span className="block overflow-hidden pb-1">
+              <motion.span
+                initial={{ y: "105%", opacity: 0 }}
+                animate={{ y: "0%", opacity: 1 }}
+                transition={{ duration: 0.85, delay: 0.32, ease: EDITORIAL_EASE }}
+                className="block bg-gradient-to-r from-[#d1fae5] via-[#86efac] to-[#4ade80] bg-clip-text text-transparent"
+              >
+                Women &amp; Communities
+              </motion.span>
             </span>
           </h1>
 
-          <p
-            data-aos="fade-up"
-            data-aos-delay="200"
-            data-aos-duration="800"
-            className="text-gray-300 text-base sm:text-base md:text-lg mb-6 md:mb-9 max-w-xl leading-relaxed"
+          {/* Supporting Copy */}
+          <motion.p
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.75, delay: 0.48, ease: EDITORIAL_EASE }}
+            className="text-[#e3e5e0] text-base md:text-lg mb-8 md:mb-10 max-w-xl leading-relaxed font-normal"
           >
             Mahila Vikas Samaj empowers women at the grassroots through
             entrepreneurship, skill development, and sustainable livelihood
             opportunities across Kerala.
-          </p>
+          </motion.p>
 
-          <div
-            data-aos="fade-up"
-            data-aos-delay="300"
-            data-aos-duration="800"
-            className="flex flex-wrap gap-3 sm:gap-4"
+          {/* Minimal Flat Actions */}
+          <motion.div
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.75, delay: 0.6, ease: EDITORIAL_EASE }}
+            className="flex flex-wrap items-center gap-3 sm:gap-4"
           >
             <a
               href="https://forms.gle/Ft3XLFztBZGoXvKc8"
               target="_blank"
               rel="noopener noreferrer"
-              className="group relative bg-green-600 text-white px-6 sm:px-10 py-3 sm:py-4 rounded-full text-sm sm:text-base font-bold transition-all hover:bg-green-700 shadow-xl shadow-green-900/40 hover:shadow-green-900/60 hover:-translate-y-1 active:scale-95 flex items-center gap-2 overflow-hidden"
+              className="bg-[#1b4332] text-[#fafaf7] border border-[#1b4332] px-6 sm:px-7 py-3 rounded-sm text-sm font-medium tracking-[0.02em] hover:bg-[#143326] transition-colors duration-200"
             >
-              <span className="relative z-10">Apply Internship</span>
-              <div className="absolute inset-0 bg-gradient-to-r from-green-400/20 to-transparent translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000" />
+              Apply Internship
             </a>
             <Link
               to="/donate"
-              className="bg-white text-green-800 px-6 sm:px-10 py-3 sm:py-4 rounded-full text-sm sm:text-base font-bold transition-all hover:bg-green-50 shadow-xl shadow-green-900/30 hover:-translate-y-1 active:scale-95"
+              className="bg-[#fafaf7] text-[#1f2421] px-6 sm:px-7 py-3 rounded-sm text-sm font-medium tracking-[0.02em] hover:bg-[#f2f1ec] transition-colors duration-200"
             >
               Donate
             </Link>
             <a
               href="#about"
-              className="backdrop-blur-md border border-white/30 text-white px-6 sm:px-10 py-3 sm:py-4 rounded-full text-sm sm:text-base font-semibold hover:bg-white/10 transition-all hover:border-white/50 active:scale-95"
+              className="text-[#fafaf7] px-2 py-3 text-sm font-medium tracking-[0.02em] border-b border-white/50 hover:border-white transition-colors duration-200"
             >
               Learn More
             </a>
-          </div>
-        </div>
-
-        {/* Right Content - Abstract visual */}
-        <div className="hidden md:block relative h-full" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="200">
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] border border-white/5 rounded-full pointer-events-none" />
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] border border-white/5 rounded-full pointer-events-none" />
+          </motion.div>
         </div>
       </div>
 
-      {/* Scroll indicator */}
-      <div
-        data-aos="fade-in"
-        data-aos-delay="800"
-        className="hidden sm:block absolute bottom-5 left-1/2 -translate-x-1/2 text-white/50"
+      {/* Subtle vertical scroll hairline */}
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 1.1, duration: 0.8 }}
+        className="hidden sm:flex absolute bottom-6 right-8 flex-col items-center gap-2 text-[#fafaf7]/60"
       >
-        <div className="w-[30px] h-[50px] border-2 border-white/20 rounded-full flex justify-center p-2">
+        <span className="text-[10px] uppercase tracking-[0.2em]">Scroll</span>
+        <div className="w-px h-10 bg-white/25 overflow-hidden relative">
           <motion.div
-            animate={{ y: [0, 15, 0] }}
-            transition={{ repeat: Infinity, duration: 2 }}
-            className="w-1.5 h-1.5 bg-green-400 rounded-full"
+            animate={{ y: ["-100%", "100%"] }}
+            transition={{ repeat: Infinity, duration: 2.2, ease: "easeInOut" }}
+            className="w-full h-1/2 bg-white/80"
           />
         </div>
-      </div>
+      </motion.div>
     </section>
   );
 };
-
-
