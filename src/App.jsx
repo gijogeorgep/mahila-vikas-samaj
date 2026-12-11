@@ -8,7 +8,6 @@ import About from "./components/About";
 import Programs from "./components/Programs";
 import Gallery from "./components/Gallery";
 import Footer from "./components/Footer";
-import EnterpriseBanner from "./components/EnterpriseBanner";
 import VideoSection from "./components/VideoSection";
 import MouSection from "./components/MouSection";
 import OrientationSection from "./components/OrientationSection";
@@ -16,6 +15,12 @@ import TribeAwarenessSection from "./components/TribeAwarenessSection";
 import AdsMeetingSection from "./components/AdsMeetingSection";
 import NirmalaSection from "./components/NirmalaSection";
 import TransectWalkSection from "./components/TransectWalkSection";
+import VijayapuramCampSection from "./components/VijayapuramCampSection";
+import PanchayatPresidentsSection from "./components/PanchayatPresidentsSection";
+import MswAwarenessVideoSection from "./components/MswAwarenessVideoSection";
+import NirmalaFieldworkSection from "./components/NirmalaFieldworkSection";
+import ReportSharingSection from "./components/ReportSharingSection";
+import BharataMataFieldworkSection from "./components/BharataMataFieldworkSection";
 import Internship from "./pages/Internship";
 import Donate from "./pages/Donate";
 import GalleryPage from "./pages/GalleryPage";
@@ -84,12 +89,21 @@ function Home() {
 
       <TribeAwarenessSection />
 
+      <VijayapuramCampSection />
+
+      <PanchayatPresidentsSection />
+
+      <MswAwarenessVideoSection />
+
+      <NirmalaFieldworkSection />
+
+      <ReportSharingSection />
+
+      <BharataMataFieldworkSection />
+
       <section id="gallery" className="scroll-mt-20">
         <Gallery preview={true} />
       </section>
-      
-      {/* Flagship Programme Banner */}
-      <EnterpriseBanner />
     </>
   );
 }

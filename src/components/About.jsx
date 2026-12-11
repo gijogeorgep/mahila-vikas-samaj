@@ -80,6 +80,133 @@ const About = () => {
           </div>
         </div>
 
+        {/* Our Role: We Facilitate. You Get Results. */}
+        <div
+          data-aos="fade-up"
+          data-aos-duration="850"
+          className="bg-white rounded-[2.5rem] p-10 md:p-16 shadow-xl shadow-gray-200/50 border border-gray-100 relative overflow-hidden"
+        >
+          <div className="absolute top-0 left-0 w-72 h-72 bg-emerald-50 rounded-full blur-3xl -ml-36 -mt-36 opacity-60 pointer-events-none" />
+
+          <div className="relative">
+            <span
+              data-aos="fade-down"
+              data-aos-delay="50"
+              className="inline-block px-4 py-1.5 bg-green-50 text-green-700 text-xs font-bold rounded-full mb-4 uppercase tracking-widest"
+            >
+              Our Role
+            </span>
+
+            <h3
+              data-aos="fade-right"
+              data-aos-delay="100"
+              className="text-3xl md:text-4xl font-bold text-green-800 mb-6"
+            >
+              We Facilitate. You Get Results.
+            </h3>
+
+            <div
+              data-aos="fade-up"
+              data-aos-delay="150"
+              className="space-y-4 text-gray-700 leading-relaxed text-lg mb-12"
+            >
+              <p>
+                Women group enterprises are one of the most powerful tools in a
+                Panchayat&apos;s development plan, and one of the hardest to
+                carry out. Mahila Vikas Samaj{" "}
+                <span className="font-bold text-green-700">
+                  facilitates the entire process
+                </span>
+                , from the first meeting with women&apos;s groups to the day
+                their enterprise opens, and for three years after. We take on
+                the field work, documentation and follow-up, so that enterprise
+                funds reach women and become working businesses.
+              </p>
+              <p className="font-medium text-gray-800">
+                Working with the consent and guidance of the Implementing
+                Officer, we see each enterprise through to completion.
+              </p>
+            </div>
+
+            <h4
+              data-aos="fade-right"
+              data-aos-delay="150"
+              className="text-2xl font-bold text-green-800 mb-8"
+            >
+              What We Facilitate
+            </h4>
+
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
+              {[
+                {
+                  num: "01",
+                  title: "Finding the Right Women",
+                  desc: "We facilitate outreach in the community, with our field teams and MSW student volunteers, and identify interested, eligible group members.",
+                },
+                {
+                  num: "02",
+                  title: "Building Understanding",
+                  desc: "We facilitate local-language orientation sessions that explain the scheme, eligibility and enterprise options in simple terms.",
+                },
+                {
+                  num: "03",
+                  title: "Proposals Ready for Approval",
+                  desc: "We prepare complete Detailed Project Reports with costing, market analysis and income projections, and submit them through the Implementing Officer.",
+                },
+                {
+                  num: "04",
+                  title: "Access to Finance",
+                  desc: "We facilitate bank loan applications, documentation and repayment planning, and follow up until the process is complete.",
+                },
+                {
+                  num: "05",
+                  title: "Set Up and Launch",
+                  desc: "We stay with each group until the enterprise is set up and open for business.",
+                },
+                {
+                  num: "06",
+                  title: "Three Years of Monitoring",
+                  desc: "We follow each enterprise for three years after launch, checking its progress, supporting the group through challenges, and reporting to the Implementing Officer so the Panchayat's investment keeps delivering results.",
+                },
+              ].map((step, i) => (
+                <div
+                  key={step.num}
+                  data-aos="fade-up"
+                  data-aos-delay={100 + i * 60}
+                  className="bg-gray-50/80 hover:bg-green-50/70 border border-gray-100 hover:border-green-200 rounded-3xl p-7 transition-all duration-300"
+                >
+                  <div className="flex items-center gap-3 mb-4">
+                    <span className="w-9 h-9 bg-green-100 text-green-700 rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">
+                      {step.num}
+                    </span>
+                    <h5 className="text-lg font-bold text-green-800 leading-snug">
+                      {step.title}
+                    </h5>
+                  </div>
+                  <p className="text-gray-600 leading-relaxed text-base">
+                    {step.desc}
+                  </p>
+                </div>
+              ))}
+            </div>
+
+            <div
+              data-aos="fade-up"
+              data-aos-delay="200"
+              className="bg-green-50/80 border-l-4 border-green-600 rounded-2xl p-6 space-y-2"
+            >
+              <p className="text-green-900 font-semibold italic text-lg">
+                We facilitate it, we complete it, and we stay for three years to
+                see it succeed.
+              </p>
+              <p className="text-green-800 italic text-base">
+                Every step is carried out with the consent and guidance of the
+                Implementing Officer.
+              </p>
+            </div>
+          </div>
+        </div>
+
         {/* Vision & Mission Grid */}
         <div className="grid md:grid-cols-2 gap-8">
           <div
