@@ -43,11 +43,6 @@ import img37 from "../assets/img37.jpeg";
 import img38 from "../assets/img38.jpeg";
 import img39 from "../assets/img39.jpeg";
 
-import ads1 from "../assets/ads_meeting/ads_meeting1.jpeg";
-import ads2 from "../assets/ads_meeting/ads_meeting2.jpeg";
-import ads3 from "../assets/ads_meeting/ads_meeting3.jpeg";
-import ads4 from "../assets/ads_meeting/ads_meeting4.jpeg";
-
 import nirmala1 from "../assets/nirmala/Nirmala1.jpeg";
 import nirmala2 from "../assets/nirmala/Nirmala2.jpeg";
 import nirmala3 from "../assets/nirmala/Nirmala3.jpeg";
@@ -58,10 +53,6 @@ const images = [
   nirmala1,
   nirmala2,
   nirmala3,
-  ads1,
-  ads2,
-  ads3,
-  ads4,
   img1,
   img2,
   img3,

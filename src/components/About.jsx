@@ -8,6 +8,7 @@ import {
   EditorialRule,
   CurtainImage,
 } from "./MotionPrimitives";
+import PanchayatSpotlight from "./PanchayatSpotlight";
 
 const facilitationSteps = [
   {
@@ -48,13 +49,6 @@ const missionItems = [
   "Support women in accessing subsidies, schemes, and resources",
   "Encourage collective and community-led enterprises",
   "Enable women to become economically self-reliant leaders",
-];
-
-const flagshipPillars = [
-  "Skill Development & Practical Training",
-  "Subsidy & Scheme Linked Business Support",
-  "Enterprise Incubation & Handholding",
-  "Women-Led Community Enterprises",
 ];
 
 const impactItems = [
@@ -280,47 +274,8 @@ const About = () => {
           </figure>
         </div>
 
-        {/* Flagship Program — Solid Deep Forest Green Editorial Panel */}
-        <div className="bg-[#1b4332] text-[#fafaf7] rounded-sm px-8 py-14 md:px-16 md:py-20">
-          <FadeUp>
-            <p className="text-[11px] uppercase tracking-[0.22em] text-[#b7cfc0] font-medium mb-4">
-              Core Focus
-            </p>
-          </FadeUp>
-
-          <MaskedReveal
-            as="h3"
-            className="font-serif-editorial text-3xl md:text-4xl font-medium mb-6 leading-[1.2] max-w-2xl"
-          >
-            Flagship Program: Grassroots Women Entrepreneurship Initiative
-          </MaskedReveal>
-
-          <FadeUp delay={0.1}>
-            <p className="text-[#dce6df] max-w-3xl mb-12 text-base md:text-[17px] leading-[1.8]">
-              Our flagship initiative focuses on identifying, nurturing, and
-              supporting women entrepreneurs at the village level. Through
-              structured training, financial access, and continuous mentoring, we
-              help women transform ideas into sustainable enterprises.
-            </p>
-          </FadeUp>
-
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 border-t border-white/15">
-            {flagshipPillars.map((item, i) => (
-              <FadeUp
-                key={i}
-                delay={0.1 + i * 0.06}
-                className="py-6 sm:pr-6 lg:px-5 lg:first:pl-0 border-b border-white/15 lg:border-b-0 lg:border-r lg:last:border-r-0"
-              >
-                <span className="text-[11px] font-medium text-[#9ec0ab] tracking-[0.16em] block mb-2">
-                  0{i + 1}
-                </span>
-                <h4 className="font-serif-editorial text-lg font-normal text-[#fafaf7] leading-snug">
-                  {item}
-                </h4>
-              </FadeUp>
-            ))}
-          </div>
-        </div>
+        {/* Where Dreams Opened Their Doors — Panchayat Spotlight */}
+        <PanchayatSpotlight />
 
         {/* Impact Summary */}
         <div id="impact" className="scroll-mt-24">

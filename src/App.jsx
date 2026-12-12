@@ -12,9 +12,7 @@ import VideoSection from "./components/VideoSection";
 import MouSection from "./components/MouSection";
 import OrientationSection from "./components/OrientationSection";
 import TribeAwarenessSection from "./components/TribeAwarenessSection";
-import AdsMeetingSection from "./components/AdsMeetingSection";
 import NirmalaSection from "./components/NirmalaSection";
-import TransectWalkSection from "./components/TransectWalkSection";
 import VijayapuramCampSection from "./components/VijayapuramCampSection";
 import PanchayatPresidentsSection from "./components/PanchayatPresidentsSection";
 import MswAwarenessVideoSection from "./components/MswAwarenessVideoSection";
@@ -67,20 +65,12 @@ function Home() {
 
       <VideoSection />
 
-      <section id="ads-initiative" className="scroll-mt-20">
-        <AdsMeetingSection />
-      </section>
+      <MswAwarenessVideoSection />
+
+      <PanchayatPresidentsSection />
 
       <section id="nirmala-internship" className="scroll-mt-20">
         <NirmalaSection />
-      </section>
-
-      <section id="transect-walk" className="scroll-mt-20">
-        <TransectWalkSection />
-      </section>
-
-      <section id="mou" className="scroll-mt-20">
-        <MouSection />
       </section>
 
       <section id="orientation" className="scroll-mt-20">
@@ -91,15 +81,15 @@ function Home() {
 
       <VijayapuramCampSection />
 
-      <PanchayatPresidentsSection />
-
-      <MswAwarenessVideoSection />
-
       <NirmalaFieldworkSection />
 
       <ReportSharingSection />
 
       <BharataMataFieldworkSection />
+
+      <section id="mou" className="scroll-mt-20">
+        <MouSection />
+      </section>
 
       <section id="gallery" className="scroll-mt-20">
         <Gallery preview={true} />

@@ -30,55 +30,70 @@ const ReportSharingSection = () => {
   return (
     <section
       id="report-sharing"
-      className="py-14 md:py-24 bg-[#f2f1ec] border-t border-[#dedcd3] text-[#1f2421] relative overflow-hidden scroll-mt-20"
+      className="py-16 md:py-24 bg-[#fafaf7] border-t border-[#dedcd3] text-[#1f2421] relative overflow-hidden scroll-mt-20"
     >
-      <div className="max-w-5xl mx-auto px-6">
-        <FadeUp className="mb-8 flex items-center justify-between gap-4">
-          <span className="text-[11px] uppercase tracking-[0.2em] text-[#2d6a4f] font-medium">
-            Study &amp; Report Sharing
-          </span>
-          <span className="text-[11px] uppercase tracking-[0.16em] text-[#535c56]">
-            Athirampuzha Grama Panchayat
-          </span>
-        </FadeUp>
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          {/* Left Editorial Story (no big heading, exact text preserved) */}
+          <div className="lg:col-span-5">
+            <FadeUp className="flex flex-wrap items-center gap-x-3 gap-y-1 mb-5">
+              <span className="text-[11px] uppercase tracking-[0.2em] text-[#2d6a4f] font-medium">
+                Study &amp; Report Sharing
+              </span>
+              <span className="text-[#c5c2b6]" aria-hidden="true">
+                •
+              </span>
+              <span className="text-[11px] uppercase tracking-[0.16em] text-[#535c56]">
+                Athirampuzha Grama Panchayat
+              </span>
+            </FadeUp>
 
-        {/* 2-Image Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {reportImages.map((src, index) => (
-            <div
-              key={index}
-              onClick={() => setSelectedIndex(index)}
-              className="group relative cursor-pointer"
-            >
-              <CurtainImage
-                src={src}
-                alt={`Athirampuzha Grama Panchayat beneficiary list study report ${index + 1}`}
-                delay={index * 0.1}
-                aspectClass="aspect-[4/3]"
-                className="rounded-sm border border-[#dedcd3] bg-[#fafaf7]"
-              />
-              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center pointer-events-none">
-                <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-[#fafaf7]/95 text-[#1f2421] p-2.5 rounded-sm">
-                  <Maximize2 size={16} strokeWidth={1.75} />
+            <EditorialRule className="bg-[#dedcd3] mb-6" />
+
+            <FadeUp delay={0.12}>
+              <p className="border-l-2 border-[#1b4332] pl-5 text-[#1f2421] text-base md:text-[18px] leading-[1.8]">
+                MSW students from Mahatma Gandhi University conducted a study of
+                the beneficiary list of Athirampuzha Grama Panchayat, with the
+                support of Mahila Vikas Samaj and under the guidance of their
+                faculty coordinator. The study examined who benefited from the
+                Panchayat&apos;s schemes and where the gaps were. The students
+                submitted their report to the Panchayat President, the Secretary
+                and the VEO.
+              </p>
+            </FadeUp>
+
+            <EditorialRule className="bg-[#dedcd3] mt-6" delay={0.18} />
+          </div>
+
+          {/* Right Staggered 2-Photo Spread */}
+          <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5 md:gap-6 items-start">
+            {reportImages.map((src, index) => (
+              <div
+                key={index}
+                onClick={() => setSelectedIndex(index)}
+                className={`group relative cursor-pointer ${
+                  index === 1 ? "sm:mt-10" : ""
+                }`}
+              >
+                <CurtainImage
+                  src={src}
+                  alt={`Athirampuzha Grama Panchayat beneficiary list study report ${index + 1}`}
+                  delay={index * 0.12}
+                  aspectClass="aspect-[4/3]"
+                  className="rounded-sm border border-[#dedcd3] bg-[#f2f1ec]"
+                />
+                <span className="absolute top-3 left-3 z-10 px-2 py-0.5 text-[10px] tracking-[0.16em] font-medium tabular-nums bg-[#1b4332]/85 text-[#fafaf7] rounded-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+                  0{index + 1}
                 </span>
+                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center pointer-events-none rounded-sm">
+                  <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-[#fafaf7]/95 text-[#1f2421] p-2.5 rounded-sm">
+                    <Maximize2 size={16} strokeWidth={1.75} />
+                  </span>
+                </div>
               </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
-
-        {/* Caption under photos */}
-        <EditorialRule className="bg-[#dedcd3] mt-10 mb-6" />
-        <FadeUp delay={0.12}>
-          <p className="text-center text-[#3a423d] text-base md:text-lg leading-relaxed max-w-3xl mx-auto">
-            MSW students from Mahatma Gandhi University conducted a study of the
-            beneficiary list of Athirampuzha Grama Panchayat, with the support
-            of Mahila Vikas Samaj and under the guidance of their faculty
-            coordinator. The study examined who benefited from the
-            Panchayat&apos;s schemes and where the gaps were. The students
-            submitted their report to the Panchayat President, the Secretary and
-            the VEO.
-          </p>
-        </FadeUp>
       </div>
 
       {/* Lightbox Modal */}

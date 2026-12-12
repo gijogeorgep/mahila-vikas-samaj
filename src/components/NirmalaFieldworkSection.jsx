@@ -44,61 +44,91 @@ const NirmalaFieldworkSection = () => {
   return (
     <section
       id="nirmala-fieldwork"
-      className="py-14 md:py-24 bg-[#fafaf7] border-t border-[#dedcd3] text-[#1f2421] relative overflow-hidden scroll-mt-20"
+      className="py-16 md:py-24 bg-[#f2f1ec] border-t border-[#dedcd3] text-[#1f2421] relative overflow-hidden scroll-mt-20"
     >
       <div className="max-w-7xl mx-auto px-6">
-        {/* Heading */}
-        <div className="max-w-3xl mb-14">
-          <FadeUp>
-            <span className="text-[11px] uppercase tracking-[0.22em] text-[#2d6a4f] font-medium block mb-4">
-              Fieldwork Documentation
-            </span>
-          </FadeUp>
-          <MaskedReveal
-            as="h2"
-            className="font-serif-editorial text-3xl md:text-5xl font-medium text-[#1b4332] tracking-[-0.02em] leading-[1.15]"
-          >
-            Community Fieldwork: Nirmala College MSW Students in Action
-          </MaskedReveal>
-          <EditorialRule className="bg-[#dedcd3] mt-8" />
-        </div>
-
-        {/* 5-Image Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-5">
-          {fieldworkImages.map((src, index) => (
-            <div
-              key={index}
-              onClick={() => setSelectedIndex(index)}
-              className={`group relative cursor-pointer ${
-                index < 2 ? "lg:col-span-3" : "lg:col-span-2"
-              }`}
+        {/* Editorial Split Header */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end mb-12">
+          <div className="lg:col-span-7">
+            <FadeUp>
+              <span className="text-[11px] uppercase tracking-[0.22em] text-[#2d6a4f] font-medium block mb-4">
+                Fieldwork Documentation
+              </span>
+            </FadeUp>
+            <MaskedReveal
+              as="h2"
+              className="font-serif-editorial text-3xl md:text-5xl font-medium text-[#1b4332] tracking-[-0.02em] leading-[1.12]"
             >
-              <CurtainImage
-                src={src}
-                alt={`Community Fieldwork: Nirmala College MSW Students in Action ${index + 1}`}
-                delay={index * 0.06}
-                aspectClass={index < 2 ? "aspect-[16/10]" : "aspect-[4/3]"}
-                className="rounded-sm border border-[#dedcd3] bg-[#f2f1ec]"
-              />
-              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center pointer-events-none">
-                <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-[#fafaf7]/95 text-[#1f2421] p-2.5 rounded-sm">
-                  <Maximize2 size={16} strokeWidth={1.75} />
-                </span>
-              </div>
-            </div>
-          ))}
+              Community Fieldwork: Nirmala College MSW Students in Action
+            </MaskedReveal>
+          </div>
+
+          <FadeUp delay={0.12} className="lg:col-span-5">
+            <p className="border-l-2 border-[#1b4332] pl-5 text-[#3a423d] text-[15px] md:text-base leading-[1.75]">
+              MSW students from Nirmala College (Autonomous), Muvattupuzha,
+              during a three-day community fieldwork programme with Mahila Vikas
+              Samaj, reaching women&apos;s groups and identifying beneficiaries
+              for group enterprises in Valakom Grama Panchayat.
+            </p>
+          </FadeUp>
         </div>
 
-        {/* Caption under photos */}
-        <EditorialRule className="bg-[#dedcd3] mt-10 mb-6" />
-        <FadeUp delay={0.1}>
-          <p className="text-center text-[#3a423d] text-base md:text-lg leading-relaxed max-w-3xl mx-auto">
-            MSW students from Nirmala College (Autonomous), Muvattupuzha, during
-            a three-day community fieldwork programme with Mahila Vikas Samaj,
-            reaching women&apos;s groups and identifying beneficiaries for group
-            enterprises in Valakom Grama Panchayat.
-          </p>
-        </FadeUp>
+        <EditorialRule className="bg-[#dedcd3] mb-10" />
+
+        {/* Asymmetric Masonry: 1 tall hero left + 2x2 grid right */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 md:gap-5">
+          {/* Hero Photo (01) */}
+          <div
+            onClick={() => setSelectedIndex(0)}
+            className="group relative cursor-pointer lg:col-span-6"
+          >
+            <CurtainImage
+              src={fieldworkImages[0]}
+              alt="Community Fieldwork: Nirmala College MSW Students in Action 1"
+              delay={0}
+              aspectClass="aspect-[4/3] lg:aspect-auto lg:h-full lg:min-h-[420px]"
+              className="rounded-sm border border-[#dedcd3] bg-[#fafaf7]"
+            />
+            <span className="absolute top-3 left-3 z-10 px-2 py-0.5 text-[10px] tracking-[0.16em] font-medium tabular-nums bg-[#1b4332]/85 text-[#fafaf7] rounded-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+              01
+            </span>
+            <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center pointer-events-none rounded-sm">
+              <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-[#fafaf7]/95 text-[#1f2421] p-2.5 rounded-sm">
+                <Maximize2 size={16} strokeWidth={1.75} />
+              </span>
+            </div>
+          </div>
+
+          {/* Right 2x2 Grid (02 - 05) */}
+          <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-5">
+            {fieldworkImages.slice(1).map((src, idx) => {
+              const actualIndex = idx + 1;
+              return (
+                <div
+                  key={actualIndex}
+                  onClick={() => setSelectedIndex(actualIndex)}
+                  className="group relative cursor-pointer"
+                >
+                  <CurtainImage
+                    src={src}
+                    alt={`Community Fieldwork: Nirmala College MSW Students in Action ${actualIndex + 1}`}
+                    delay={actualIndex * 0.06}
+                    aspectClass="aspect-[4/3]"
+                    className="rounded-sm border border-[#dedcd3] bg-[#fafaf7]"
+                  />
+                  <span className="absolute top-3 left-3 z-10 px-2 py-0.5 text-[10px] tracking-[0.16em] font-medium tabular-nums bg-[#1b4332]/85 text-[#fafaf7] rounded-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+                    0{actualIndex + 1}
+                  </span>
+                  <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center pointer-events-none rounded-sm">
+                    <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-[#fafaf7]/95 text-[#1f2421] p-2.5 rounded-sm">
+                      <Maximize2 size={16} strokeWidth={1.75} />
+                    </span>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
       </div>
 
       {/* Lightbox Modal */}
