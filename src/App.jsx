@@ -7,6 +7,7 @@ import { Hero } from "./components/Hero";
 import About from "./components/About";
 import Programs from "./components/Programs";
 import Gallery from "./components/Gallery";
+import ContactSection from "./components/ContactSection";
 import Footer from "./components/Footer";
 import VideoSection from "./components/VideoSection";
 import MouSection from "./components/MouSection";
@@ -94,6 +95,8 @@ function Home() {
       <section id="gallery" className="scroll-mt-20">
         <Gallery preview={true} />
       </section>
+
+      <ContactSection />
     </>
   );
 }

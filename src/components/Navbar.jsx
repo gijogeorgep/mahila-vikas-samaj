@@ -260,6 +260,14 @@ const Navbar = () => {
             <span className={underlineClass(isActive("/internship"))} />
           </Link>
 
+          <Link
+            to="/#contact"
+            className={navLinkClass(isActive("/", "#contact"))}
+          >
+            Contact
+            <span className={underlineClass(isActive("/", "#contact"))} />
+          </Link>
+
           {/* CTA */}
           <Link
             to="/donate"
@@ -455,6 +463,18 @@ const Navbar = () => {
                   }`}
                 >
                   Internship
+                </Link>
+
+                <Link
+                  to="/#contact"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className={`block rounded-sm px-4 py-2.5 font-medium text-sm transition-colors ${
+                    isActive("/", "#contact")
+                      ? "bg-[#eef3ef] text-[#1b4332]"
+                      : "text-[#1f2421] hover:bg-[#eef3ef] hover:text-[#1b4332]"
+                  }`}
+                >
+                  Contact
                 </Link>
 
                 <Link
