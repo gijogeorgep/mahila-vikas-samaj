@@ -9,6 +9,7 @@ import {
   CurtainImage,
 } from "./MotionPrimitives";
 import PanchayatSpotlight from "./PanchayatSpotlight";
+import InaugurationSection from "./InaugurationSection";
 
 const facilitationSteps = [
   {
@@ -234,6 +235,9 @@ const About = () => {
             </ul>
           </FadeUp>
         </div>
+
+        {/* 2026–27 Grassroots Engagement Inauguration */}
+        <InaugurationSection />
 
         {/* Media Showcase — Documentary Photo Reveals */}
         <div className="grid md:grid-cols-2 gap-10 md:gap-12 items-start">

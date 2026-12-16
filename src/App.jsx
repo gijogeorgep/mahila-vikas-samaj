@@ -20,7 +20,6 @@ import MswAwarenessVideoSection from "./components/MswAwarenessVideoSection";
 import NirmalaFieldworkSection from "./components/NirmalaFieldworkSection";
 import ReportSharingSection from "./components/ReportSharingSection";
 import BharataMataFieldworkSection from "./components/BharataMataFieldworkSection";
-import InaugurationSection from "./components/InaugurationSection";
 import Internship from "./pages/Internship";
 import Donate from "./pages/Donate";
 import GalleryPage from "./pages/GalleryPage";
@@ -64,8 +63,6 @@ function Home() {
       <section id="programs" className="scroll-mt-20">
         <Programs />
       </section>
-
-      <InaugurationSection />
 
       <VideoSection />
 

@@ -10,8 +10,8 @@ import {
 import { MaskedReveal, FadeUp, EditorialRule } from "./MotionPrimitives";
 
 const CONTACT_EMAIL = "mahilavikassamaj@gmail.com";
-const CONTACT_PHONE = "+91 9567866487";
-const WHATSAPP_NUMBER = "9567866487";
+const CONTACT_PHONE = "+91 7034139673";
+const WHATSAPP_NUMBER = "7034139673";
 
 const ContactSection = () => {
   const [formData, setFormData] = useState({

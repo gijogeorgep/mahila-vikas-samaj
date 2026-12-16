@@ -103,11 +103,11 @@ const InaugurationSection = () => {
   }, [selectedIndex]);
 
   return (
-    <section
+    <div
       id="inauguration-2026-27"
-      className="py-14 md:py-24 bg-[#f2f1ec] border-t border-[#dedcd3] text-[#1f2421] relative overflow-hidden scroll-mt-20"
+      className="scroll-mt-24 bg-[#f2f1ec] border border-[#dedcd3] rounded-sm p-6 sm:p-10 md:p-14 text-[#1f2421] relative overflow-hidden"
     >
-      <div className="max-w-7xl mx-auto px-6">
+      <div>
         {/* Editorial Header */}
         <div className="max-w-4xl mb-12 md:mb-14">
           <FadeUp>
@@ -262,7 +262,7 @@ const InaugurationSection = () => {
           </motion.div>
         )}
       </AnimatePresence>
-    </section>
+    </div>
   );
 };
 
