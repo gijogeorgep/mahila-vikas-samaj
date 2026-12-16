@@ -1,16 +1,32 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 @import "tailwindcss";
 
 @theme {
+  --font-serif-editorial: "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans-clean: "Inter", system-ui, -apple-system, sans-serif;
   --font-montserrat: "Montserrat", sans-serif;
+
+  /* Minimal NGO Palette */
+  --color-paper: #fafaf7;
+  --color-paper-muted: #f2f1ec;
+  --color-ink: #1f2421;
+  --color-ink-muted: #535c56;
+  --color-forest: #1b4332;
+  --color-forest-light: #2d6a4f;
+  --color-forest-tint: #eef3ef;
+  --color-rule: #dedcd3;
 }
 
 html, body {
-  overflow-x: hidden;
+  overflow-x: clip;
   scroll-behavior: smooth;
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans-clean);
+  -webkit-font-smoothing: antialiased;
 }
 
-/* Enhanced AOS smooth transitions */
+/* Enhanced AOS smooth transitions for legacy sections not yet migrated */
 [data-aos] {
   pointer-events: auto;
 }
@@ -23,5 +39,3 @@ html, body {
 .animate-slide-down {
   animation: slide-down 0.3s ease-out;
 }
-
-

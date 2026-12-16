@@ -1,5 +1,10 @@
 import { useState } from "react";
 import { Check, Copy, Heart, IndianRupee, Landmark, QrCode } from "lucide-react";
+import {
+  MaskedReveal,
+  FadeUp,
+  EditorialRule,
+} from "../components/MotionPrimitives";
 
 const upiId = "9847303256@cnrb";
 const payeeName = "MAHILA VIKAS SAMAJ";
@@ -19,110 +24,103 @@ const Donate = () => {
   };
 
   return (
-    <main className="bg-white text-gray-900 overflow-hidden">
-      <section className="relative bg-gradient-to-br from-green-50 via-white to-emerald-50 py-20 md:py-28">
-        <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-[1.05fr_0.95fr] gap-12 items-center">
-          <div
-            data-aos="fade-right"
-            data-aos-duration="800"
-            className="max-w-2xl"
-          >
-            <span
-              data-aos="fade-down"
-              data-aos-duration="600"
-              className="inline-flex items-center gap-2 rounded-full bg-green-100 px-5 py-2 text-sm font-bold uppercase tracking-widest text-green-700 mb-8"
-            >
-              <Heart size={16} fill="currentColor" />
-              Support our work
-            </span>
-            <h1
-              data-aos="fade-up"
-              data-aos-delay="100"
-              className="text-5xl md:text-7xl font-extrabold tracking-tight leading-[1.05] mb-8 text-gray-950"
+    <main className="bg-[#fafaf7] text-[#1f2421] overflow-hidden">
+      <section className="py-14 md:py-24 border-b border-[#dedcd3]">
+        <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12 lg:gap-16 items-start lg:items-center">
+          {/* Left Copy & Actions */}
+          <div className="lg:col-span-6 max-w-2xl">
+            <FadeUp>
+              <span className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-[#2d6a4f] font-medium mb-5">
+                <Heart size={14} strokeWidth={1.75} />
+                Support our work
+              </span>
+            </FadeUp>
+
+            <MaskedReveal
+              as="h1"
+              className="text-4xl sm:text-5xl md:text-6xl font-semibold tracking-[-0.025em] leading-[1.08] text-[#1b4332]"
             >
               Donate to Mahila Vikas Samaj
-            </h1>
-            <p
-              data-aos="fade-up"
-              data-aos-delay="200"
-              className="text-xl text-gray-600 leading-relaxed mb-10"
-            >
-              Your contribution helps us continue grassroots programmes for
-              women entrepreneurship, livelihood training, and community-led
-              development across Kerala.
-            </p>
+            </MaskedReveal>
 
-            <div
-              data-aos="fade-up"
-              data-aos-delay="300"
-              className="flex flex-wrap gap-4"
-            >
+            <EditorialRule className="bg-[#dedcd3] my-6" />
+
+            <FadeUp delay={0.1}>
+              <p className="text-base md:text-xl text-[#3a423d] leading-[1.75] mb-9">
+                Your contribution helps us continue grassroots programmes for
+                women entrepreneurship, livelihood training, and community-led
+                development across Kerala.
+              </p>
+            </FadeUp>
+
+            <FadeUp delay={0.16} className="flex flex-wrap gap-3 sm:gap-4">
               <a
                 href={upiLink}
-                className="inline-flex items-center gap-3 rounded-full bg-green-600 px-8 py-4 text-white font-bold shadow-xl shadow-green-900/20 hover:bg-green-700 hover:-translate-y-1 active:scale-95 transition-all"
+                className="inline-flex items-center gap-2.5 rounded-sm bg-[#1b4332] px-7 py-3.5 text-sm font-medium tracking-[0.02em] text-[#fafaf7] hover:bg-[#143326] transition-colors duration-200"
               >
-                <IndianRupee size={20} />
+                <IndianRupee size={16} strokeWidth={1.75} />
                 Pay with UPI
               </a>
               <button
                 type="button"
                 onClick={copyUpiId}
-                className="inline-flex items-center gap-3 rounded-full border border-green-200 bg-white px-8 py-4 text-green-800 font-bold shadow-sm hover:bg-green-50 active:scale-95 transition-all"
+                className="inline-flex items-center gap-2.5 rounded-sm border border-[#1b4332]/30 bg-[#fafaf7] px-7 py-3.5 text-sm font-medium tracking-[0.02em] text-[#1b4332] hover:bg-[#eef3ef] transition-colors duration-200"
               >
-                {copied ? <Check size={20} /> : <Copy size={20} />}
+                {copied ? (
+                  <Check size={16} strokeWidth={1.75} />
+                ) : (
+                  <Copy size={16} strokeWidth={1.75} />
+                )}
                 {copied ? "Copied" : "Copy UPI ID"}
               </button>
-            </div>
+            </FadeUp>
           </div>
 
-          <div
-            data-aos="fade-left"
-            data-aos-duration="850"
-            className="bg-white border border-gray-100 shadow-2xl shadow-gray-200/70 rounded-[2rem] p-5 md:p-7 max-w-[480px] w-full mx-auto"
-          >
-            <div className="flex items-center justify-between gap-4 mb-5">
-              <div>
-                <p className="text-sm font-bold uppercase tracking-widest text-green-700">
-                  UPI QR
-                </p>
-                <h2 className="text-2xl font-extrabold text-gray-950">
-                  Scan to Donate
-                </h2>
-              </div>
-              <div className="w-12 h-12 rounded-2xl bg-green-100 text-green-700 flex items-center justify-center">
-                <QrCode size={24} />
-              </div>
-            </div>
-
-            <img
-              src="/donation-qr.png"
-              alt="UPI QR code for Mahila Vikas Samaj donations"
-              data-aos="zoom-in"
-              data-aos-delay="200"
-              className="w-full max-h-[62vh] md:max-h-[560px] object-contain rounded-3xl border border-gray-100 bg-white"
-            />
-
-            <div
-              data-aos="fade-up"
-              data-aos-delay="300"
-              className="mt-6 rounded-3xl bg-gray-50 p-5 border border-gray-100"
-            >
-              <div className="flex items-start gap-4">
-                <div className="w-11 h-11 rounded-2xl bg-white text-green-700 flex items-center justify-center shadow-sm">
-                  <Landmark size={22} />
-                </div>
+          {/* Right QR & UPI Details Card */}
+          <FadeUp delay={0.12} className="lg:col-span-6 w-full max-w-[460px] mx-auto lg:ml-auto lg:mr-0">
+            <div className="bg-[#fafaf7] border border-[#dedcd3] rounded-sm p-6 sm:p-8">
+              <div className="flex items-center justify-between gap-4 pb-5 mb-6 border-b border-[#dedcd3]">
                 <div>
-                  <p className="text-sm text-gray-500 font-semibold">UPI ID</p>
-                  <p className="text-xl font-extrabold text-gray-950 break-all">
-                    {upiId}
+                  <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-[#2d6a4f] mb-1">
+                    UPI QR
                   </p>
-                  <p className="text-sm text-gray-500 mt-2">
-                    Payee: Mahila Vikas Samaj
-                  </p>
+                  <h2 className="text-xl sm:text-2xl font-medium text-[#1f2421]">
+                    Scan to Donate
+                  </h2>
+                </div>
+                <div className="w-10 h-10 rounded-sm border border-[#dedcd3] bg-[#f2f1ec] text-[#1b4332] flex items-center justify-center shrink-0">
+                  <QrCode size={18} strokeWidth={1.75} />
+                </div>
+              </div>
+
+              <div className="bg-white border border-[#dedcd3] rounded-sm p-3">
+                <img
+                  src="/donation-qr.png"
+                  alt="UPI QR code for Mahila Vikas Samaj donations"
+                  className="w-full max-h-[58vh] md:max-h-[480px] object-contain"
+                />
+              </div>
+
+              <div className="mt-6 bg-[#f2f1ec] border border-[#dedcd3] rounded-sm p-5">
+                <div className="flex items-start gap-3.5">
+                  <div className="w-9 h-9 rounded-sm border border-[#dedcd3] bg-[#fafaf7] text-[#1b4332] flex items-center justify-center shrink-0 mt-0.5">
+                    <Landmark size={16} strokeWidth={1.75} />
+                  </div>
+                  <div className="min-w-0">
+                    <p className="text-[11px] uppercase tracking-[0.16em] text-[#535c56] font-medium">
+                      UPI ID
+                    </p>
+                    <p className="text-lg sm:text-xl font-semibold text-[#1f2421] break-all mt-0.5">
+                      {upiId}
+                    </p>
+                    <p className="text-sm text-[#535c56] mt-1.5">
+                      Payee: Mahila Vikas Samaj
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
+          </FadeUp>
         </div>
       </section>
     </main>

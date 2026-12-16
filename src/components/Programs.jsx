@@ -6,132 +6,103 @@ import {
   TrendingUp,
   Coins,
   UserPlus,
-  ArrowRight
 } from "lucide-react";
+import { MaskedReveal, FadeUp, EditorialRule } from "./MotionPrimitives";
 
 const programs = [
   {
     title: "Women Entrepreneurship",
     desc: "Supporting women to start and sustain small businesses through training, mentorship, and access to resources.",
-    icon: <Briefcase className="text-green-600" size={28} />,
-    color: "bg-green-50"
+    icon: Briefcase,
   },
   {
     title: "Skill Development",
     desc: "Providing vocational and technical skills to improve employability and income generation.",
-    icon: <BookOpen className="text-emerald-600" size={28} />,
-    color: "bg-emerald-50"
+    icon: BookOpen,
   },
   {
     title: "Self Help Groups",
     desc: "Strengthening women-led SHGs to promote savings, financial inclusion, and collective growth.",
-    icon: <Users className="text-teal-600" size={28} />,
-    color: "bg-teal-50"
+    icon: Users,
   },
   {
     title: "Livelihood Support",
     desc: "Enabling sustainable livelihoods through local enterprises and community-based initiatives.",
-    icon: <TrendingUp className="text-cyan-600" size={28} />,
-    color: "bg-cyan-50"
+    icon: TrendingUp,
   },
   {
     title: "Financial Literacy",
     desc: "Educating women on savings, credit management, and government welfare schemes.",
-    icon: <Coins className="text-green-700" size={28} />,
-    color: "bg-green-50"
+    icon: Coins,
   },
   {
     title: "Leadership Development",
     desc: "Building confidence and leadership skills for active participation in governance and society.",
-    icon: <UserPlus className="text-emerald-700" size={28} />,
-    color: "bg-emerald-50"
+    icon: UserPlus,
   },
 ];
 
 const Programs = () => {
   return (
-    <section className="w-full bg-white py-24 overflow-hidden">
+    <section className="w-full bg-[#f2f1ec] border-t border-[#dedcd3] py-14 md:py-24 overflow-hidden text-[#1f2421]">
       <div className="max-w-7xl mx-auto px-6">
-
         {/* Section Header */}
-        <div
-          data-aos="fade-up"
-          data-aos-duration="800"
-          className="text-center max-w-3xl mx-auto mb-20"
-        >
-          <span
-            data-aos="fade-down"
-            data-aos-duration="600"
-            className="inline-block px-4 py-1.5 bg-green-50 text-green-700 text-sm font-bold rounded-full mb-6 uppercase tracking-widest"
-          >
-            Our Initiatives
-          </span>
-          <h2
-            data-aos="fade-up"
-            data-aos-delay="100"
-            className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 tracking-tight"
+        <div className="max-w-3xl mb-16">
+          <FadeUp>
+            <span className="text-[11px] uppercase tracking-[0.22em] text-[#2d6a4f] font-medium block mb-4">
+              Our Initiatives
+            </span>
+          </FadeUp>
+          <MaskedReveal
+            as="h2"
+            className="font-serif-editorial text-4xl md:text-5xl font-medium text-[#1b4332] tracking-[-0.02em] leading-[1.15] mb-5"
           >
             Empowering Women at the Grassroots
-          </h2>
-          <div
-            data-aos="zoom-in"
-            data-aos-delay="150"
-            className="w-20 h-1.5 bg-green-600 mx-auto rounded-full mb-8"
-          />
-          <p
-            data-aos="fade-up"
-            data-aos-delay="200"
-            className="text-gray-600 text-lg leading-relaxed"
-          >
-            Our initiatives focus on creating sustainable opportunities for women
-            through education, entrepreneurship, and community support.
-          </p>
+          </MaskedReveal>
+          <EditorialRule className="bg-[#dedcd3] my-6" />
+          <FadeUp delay={0.1}>
+            <p className="text-[#3a423d] text-base md:text-lg leading-[1.8]">
+              Our initiatives focus on creating sustainable opportunities for women
+              through education, entrepreneurship, and community support.
+            </p>
+          </FadeUp>
         </div>
 
-        {/* Cards Grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {programs.map((item, index) => (
-            <div
-              key={index}
-              data-aos="fade-up"
-              data-aos-delay={index * 100}
-              data-aos-duration="750"
-              className="group bg-white rounded-3xl p-8 shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 border border-gray-50 relative overflow-hidden"
-            >
-              <div
-                data-aos="zoom-in"
-                data-aos-delay={index * 100 + 100}
-                className={`w-16 h-16 ${item.color} rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500`}
+        {/* Hairline Editorial Grid */}
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-[#dedcd3]">
+          {programs.map((item, index) => {
+            const Icon = item.icon;
+            return (
+              <FadeUp
+                key={index}
+                delay={index * 0.05}
+                className="group border-r border-b border-[#dedcd3] p-8 md:p-10 bg-[#f2f1ec] hover:bg-[#fafaf7] transition-colors duration-300"
               >
-                {item.icon}
-              </div>
+                <div className="flex items-center justify-between mb-8">
+                  <Icon
+                    size={22}
+                    strokeWidth={1.6}
+                    className="text-[#1b4332]"
+                  />
+                  <span className="font-serif-editorial text-sm text-[#535c56]">
+                    0{index + 1}
+                  </span>
+                </div>
 
-              <h3 className="text-2xl font-bold text-gray-900 mb-4 group-hover:text-green-700 transition-colors">
-                {item.title}
-              </h3>
+                <h3 className="font-serif-editorial text-2xl font-medium text-[#1f2421] mb-3 group-hover:text-[#1b4332] transition-colors">
+                  {item.title}
+                </h3>
 
-              <p className="text-gray-600 leading-relaxed text-lg mb-8">
-                {item.desc}
-              </p>
-
-              <div className="flex items-center gap-2 text-green-700 font-bold opacity-0 group-hover:opacity-100 transition-all duration-300 translate-x-[-10px] group-hover:translate-x-0">
-                <span>Learn More</span>
-                <ArrowRight size={18} />
-              </div>
-
-              {/* Decorative background number */}
-              <span className="absolute -bottom-4 -right-2 text-8xl font-black text-gray-100/50 pointer-events-none group-hover:text-green-500/10 transition-colors">
-                0{index + 1}
-              </span>
-            </div>
-          ))}
+                <p className="text-[#535c56] leading-relaxed text-[15px] md:text-base">
+                  {item.desc}
+                </p>
+              </FadeUp>
+            );
+          })}
         </div>
-
       </div>
     </section>
   );
 };
 
 export default Programs;
-
-
